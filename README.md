@@ -1,4 +1,4 @@
-                      class Solution {  
+              class Solution {  
     public int[] resultArray(int[] nums) {
        List<Integer> arr1  = new  ArrayList<>();
         List<Integer> arr2 = new ArrayList<>();    
@@ -156,7 +156,7 @@ class Solution {
   private String reversed(final String s) {
     return new StringBuilder(s).reverse().toString();
   }
-} Solution {
+} Solution{
   public int maximumProduct(int[] nums) {
     final int n = nums.length;
     Arrays.sort(nums);
