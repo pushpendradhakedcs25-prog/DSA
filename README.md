@@ -37,7 +37,7 @@
         }
 
         return dp[0][n - 1] >= 0;
-    }
+    } 
 }
 class Solution {
   // Same as 3014. Minimum Number of Pushes to Type Word I
